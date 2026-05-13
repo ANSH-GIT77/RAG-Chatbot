@@ -1,0 +1,11 @@
+# Sensitive API Keys (CRITICAL)
+.env
+
+# Python Environment
+venv/
+__pycache__/
+*.py[cod]
+
+# Streamlit/OS junk
+.streamlit/
+.DS_Store
